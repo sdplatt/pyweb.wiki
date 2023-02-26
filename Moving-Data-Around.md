@@ -1,0 +1,29 @@
+# Data in modern Python
+```python
+
+# tuple
+tuple_thing = ("yeti", "Abominable Snowman", "Himalayas")
+print("Name is", tuple_thing[0])
+# list
+list_thing = ["yeti", "Abominable Snowman", "Himalayas"]
+print("Name is", list_thing[0])
+# set
+
+# dictionary
+dict_thing = {"name": "yeti", "description": "Abominable Snowman","location": "Himalayas"}
+print("Name is", dict_thing["name"])
+
+#classes
+
+# dataclasses
+from dataclasses import dataclass
+@dataclass
+class CreatureDataClass():
+    name: str
+    location: str
+    description: str
+#using it
+dataclass_thing = CreatureDataClass("yeti","Abominable Snowman", "Himalayas")
+print("Name is", dataclass_thing.name)
+
+```
