@@ -9,6 +9,9 @@
 ```
 
 ```console
+# Body only
+http -b localhost:8000/hi 
+http -v localhost:8000/hi
 # in httpIE single =
 http -v localhost:8000/hi who=Mom
 # Compare to
