@@ -12,7 +12,7 @@
 `poetry install..`
 
 ## Srce formatting
-# https://black.readthedocs.io/en/stable/integrations/editors.html#visual-studio-code
+https://black.readthedocs.io/en/stable/integrations/editors.html#visual-studio-code
 `pip install black`
 
 ## Testing pytest
