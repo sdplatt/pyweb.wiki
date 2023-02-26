@@ -2,9 +2,11 @@
 
 1. get value of who from the JSON-formatted request body.
 
-`@app.post("/hi")`
-`def greet(who:str = Body(embed=True)):`
-    `return f"Hello? {who}?"`
+```python
+@app.post("/hi")
+   def greet(who:str = Body(embed=True)):
+    return f"Hello? {who}?"
+```
 
 1.1 and in httpIE single =
 `http -v localhost:8000/hi who=Mom`<br>
