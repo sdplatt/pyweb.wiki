@@ -26,6 +26,9 @@ pytest
 `http -b localhost:8000/hi`
 `#Everything_`
 `http -v localhost:8000/hi`
+
+*query params auto detect if not in decorator
+http localhost:8000/hi who==Mom
  
 # Run it
 `uvicorn hello:app --port 8888 --reload`
