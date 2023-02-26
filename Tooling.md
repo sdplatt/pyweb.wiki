@@ -1,8 +1,8 @@
 # Setup
-
-`$ python3 --version `
-`> 3.9`
 ``
+`$ python3 --version
+> 3.9
+
 `# each time`
 ``
 `$ python -m venv venv1`
