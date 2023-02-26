@@ -41,7 +41,7 @@ http localhost:8000/hi who==Mom
  
 # Run it
 
-```python
+```console
 uvicorn hello:app --port 8888 --reload
 uvicorn web:app --port 8002 --reload
 ```
