@@ -48,4 +48,21 @@ print("Name is", dataclass_thing.name)
 * Data validation
 * Serialization to and from formats like JSON
 
+#Cconstraints
+max_length to_upper regex
+gt lt 
+min_items
+```python
+from pydantic import BaseModel, constr
+class Creature(BaseModel):
+    name: constr(min_length=2)
+    location: str
+
+# That ... argument to Field() means that a value is required, and that there’s no default value.
+from pydantic import BaseModel, Field
+class Creature(BaseModel):
+      name: str = Field(..., min_length=2)
+      location: str
+     description: str
+```
 
