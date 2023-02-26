@@ -9,6 +9,7 @@ Everything up-to-date!!
 
 # Email templates
 https://rest-apis-flask.teclado.com/docs/course_intro/
+https://github.com/mailgun/transactional-email-templates/blob/master/templates/inlined/action.html
 
 #Flask part
 
