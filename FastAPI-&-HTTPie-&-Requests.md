@@ -20,6 +20,10 @@ http -v localhost:8000/hi who=Mom
 http localhost:8000/hi who==Mom
 # Header
 http -v localhost:8000/hi who:Mom
+# pass params
+http http://localhost:8002/user name==dyde
+
+
 ```
 
 
