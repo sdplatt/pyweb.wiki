@@ -1,3 +1,9 @@
+# resources
+Oreilly -> Lubanovic Fast API Still a WIP!
+<br/>
+https://fastapi.tiangolo.com/tutorial/
+
+
 # dependencies
 
 ```python
