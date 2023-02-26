@@ -1,6 +1,4 @@
-## A. HTTP Requests
-
-1. get value of who from the JSON-formatted request body.
+## HTTP Requests
 
 ```python
 @app.post("/hi")
@@ -8,10 +6,14 @@
     return f"Hello? {who}?"
 ```
 
+# HTTPie
 ```console
 # Body only
 http -b localhost:8000/hi 
+#all
 http -v localhost:8000/hi
+# agent
+http -v localhost:8000/agent
 # in httpIE single =
 http -v localhost:8000/hi who=Mom
 # Compare to
