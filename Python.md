@@ -40,3 +40,12 @@ dataclass_thing = CreatureDataClass("yeti","Abominable Snowman", "Himalayas")
 print("Name is", dataclass_thing.name)
 
 ```
+
+# Pydantic
+* A union of possible alternative types
+* Missing/optional values if Optional is not in the type description, the field must have a value
+* Default values
+* Data validation
+* Serialization to and from formats like JSON
+
+
