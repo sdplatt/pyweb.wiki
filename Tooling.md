@@ -1,9 +1,12 @@
 # Setup
 
 `$ python3 --version `
-`> 3.9`&nbsp;
-`# each time`&nbsp;
-`$ python -m venv venv1`&nbsp;
+`> 3.9`
+``
+`# each time`
+``
+`$ python -m venv venv1`
+``
 `$ source venv1/bin/activate #deactivate`
 
 # Poetry (pyproject.toml) vs PIP
