@@ -21,12 +21,11 @@ https://black.readthedocs.io/en/stable/integrations/editors.html#visual-studio-c
 pytest
 
 # Api testing
-http localhost:8888/hi
-
-_just response_
-http -b localhost:8000/hi
-_Everything_
-http -v localhost:8000/hi
+`http localhost:8888/hi`
+`#just response_`
+`http -b localhost:8000/hi`
+`#Everything_`
+`http -v localhost:8000/hi`
  
 # Run it
 `uvicorn hello:app --port 8888 --reload`
