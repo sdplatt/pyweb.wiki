@@ -17,6 +17,15 @@ $ source venv1/bin/activate`
 https://black.readthedocs.io/en/stable/integrations/editors.html#visual-studio-code
 `pip install black`
 
+
+
+
+#Tyepsafety
+
+```console
+pip install mypy
+```
+
 # Testing 
 pytest
 
@@ -32,3 +41,4 @@ http localhost:8000/hi who==Mom
  
 # Run it
 `uvicorn hello:app --port 8888 --reload`
+
