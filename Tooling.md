@@ -17,8 +17,16 @@ $ source venv1/bin/activate`
 https://black.readthedocs.io/en/stable/integrations/editors.html#visual-studio-code
 `pip install black`
 
-# Testing pytest
- 
+# Testing 
+pytest
 
+# Api testing
+http localhost:8888/hi
+
+_just response_
+http -b localhost:8000/hi
+_Everything_
+http -v localhost:8000/hi
+ 
 # Run it
 `uvicorn hello:app --port 8888 --reload`
