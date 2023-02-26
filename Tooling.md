@@ -4,10 +4,9 @@
 
 _each time_
 
-``
-`$ python -m venv venv1`
-``
-`$ source venv1/bin/activate #deactivate`
+`$ python3 -m venv venv1
+$ source venv1/bin/activate` 
+#deactivate`
 
 # Poetry (pyproject.toml) vs PIP
 `pip install poetry`&nbsp;
