@@ -11,3 +11,8 @@ app = Starlette(debug=True, routes=[
 ])
 
 ```
+# running it..
+
+```console
+uvicorn app:starlette_hello
+```
