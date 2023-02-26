@@ -40,5 +40,9 @@ pytest
 http localhost:8000/hi who==Mom
  
 # Run it
-`uvicorn hello:app --port 8888 --reload`
+
+```python
+uvicorn hello:app --port 8888 --reload
+uvicorn web:app --port 8002 --reload
+```
 
