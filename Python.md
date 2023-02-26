@@ -48,10 +48,9 @@ print("Name is", dataclass_thing.name)
 * Data validation
 * Serialization to and from formats like JSON
 
-#Cconstraints
-max_length to_upper regex
-gt lt 
-min_items
+# Constraints:
+max_length | to_upper | regex | gt lt |  min_items
+<br/>
 ```python
 from pydantic import BaseModel, constr
 class Creature(BaseModel):
