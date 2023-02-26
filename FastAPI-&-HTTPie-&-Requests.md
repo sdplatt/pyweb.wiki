@@ -13,9 +13,11 @@
 1.1.1 Compare to
 `http localhost:8000/hi who==Mom`<br>
 
-`import requests`<br>
-`r = requests.get("localhost:8000/hi/Mom")`<br>
-`r = requests.get("http://localhost:8000/hi?who=Mom")`<br>
-`r = requests.get("http://localhost:8000/hi", params={"who": "Mom"}) `<br>
-`r = requests.post("http://localhost:8000/hi", json={"who": "Mom"})`<br>
-`r.json()`<br>
+```python
+import requests
+r = requests.get("localhost:8000/hi/Mom")
+r = requests.get("http://localhost:8000/hi?who=Mom")
+r = requests.get("http://localhost:8000/hi", params={"who": "Mom"}) 
+r = requests.post("http://localhost:8000/hi", json={"who": "Mom"})
+r.json()
+```
