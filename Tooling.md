@@ -2,12 +2,15 @@
 
 `$ python3 --version # > 3.9``
 
-# VirtuaLEvns
+# VirtuaLEnv
 
+First TIME
 ```console
-python3 -m venv .env
+python -m venv .env
 source .env/bin/activate
 python3.10 -m venv .venv #.venv hidden
+pip install -r requirements.txt
+pip freeze > requirements.txt 
 ```
 
 VS Code 
