@@ -32,7 +32,14 @@ https://black.readthedocs.io/en/stable/integrations/editors.html#visual-studio-c
 pip install mypy
 ```
 
-# Testing 
+
+# Manual Testing
+insomnia client
+
+# Automated Testing
+..later...
+
+## Unit testing
 pytest
 
 # Api testing
