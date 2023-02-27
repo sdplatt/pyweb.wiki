@@ -2,11 +2,17 @@
 
 `$ python3 --version # > 3.9``
 
-_each time_
+# VirtuaLEvns
 
-`$ python3 -m venv venv1
-$ source venv1/bin/activate` 
-#deactivate`
+```console
+python3 -m venv venv1
+source venv1/bin/activate #deactivate
+python3.10 -m venv .venv #.venv hidden
+```
+
+VS Code 
+Command SHift P select interpreter w path created
+
 
 # Poetry (pyproject.toml) vs PIP
 `pip install poetry`&nbsp;
