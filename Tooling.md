@@ -5,8 +5,8 @@
 # VirtuaLEvns
 
 ```console
-python3 -m venv venv1
-source venv1/bin/activate #deactivate
+python3 -m venv .env
+source .env/bin/activate
 python3.10 -m venv .venv #.venv hidden
 ```
 
