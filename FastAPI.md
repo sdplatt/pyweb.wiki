@@ -65,7 +65,14 @@ def check_dep(name: str = Query(...), password: str = Query(...)):
     if not name:
         raise ValueError("Name cannot be empty")
 
-
-
-
 ```
+
+# Body Fields
+
+Actually, Query, Path and others you'll see next create objects of subclasses of a common Param class, which is itself a subclass of Pydantic's FieldInfo class.
+
+And Pydantic's Field returns an instance of FieldInfo as well.
+
+Body also returns objects of a subclass of FieldInfo directly. And there are others you will see later that are subclasses of the Body class.
+
+Remember that when you import Query, Path, and others from fastapi, those are actually functions that return special classes.
