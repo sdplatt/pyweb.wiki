@@ -11,6 +11,10 @@ When you declare a default value for non-path parameters (for now, we have only 
 If you don't want to add a specific value but just make it optional, set the default as None.
 But when you want to make a query parameter required, you can just not declare any default value:
 
+needy, a required str.
+skip, an int with a default value of 0.
+limit, an optional int.
+
 ```python
 @app.get("/items/{item_id}")
 async def read_user_item(
