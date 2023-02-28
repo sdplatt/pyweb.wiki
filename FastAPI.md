@@ -1,7 +1,9 @@
 # resources
-Oreilly -> Lubanovic Fast API Still a WIP!
-<br/>
-https://fastapi.tiangolo.com/tutorial/
+* Oreilly -> Lubanovic Fast API Still a WIP!
+* https://fastapi.tiangolo.com/tutorial/
+https://www.starlette.io/ 
+https://docs.pydantic.dev/
+
 
 
 # dependencies
