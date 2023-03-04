@@ -1,11 +1,10 @@
 # Validators
 
-```html
-<font color="red">This text is red
+```text
 In FastAPI (and Pydantic), the always=True argument passed to a validator method indicates that the validator should be run even if the field being validated is not provided in the input data.
 
 By default, if a field is not provided in the input data, Pydantic will not run any validators for that field. However, by setting always=True, you can ensure that the validator is run even if the field is not provided.
-</font>
+
 ````
 
 # Union 
