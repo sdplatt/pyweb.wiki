@@ -14,7 +14,62 @@ def downgrade():
 ```
 # You will also need to have a .ini configuration file and a env.py script,
 
-```sh
+````sh
 alembic upgrade head
 alembic downgrade base
 ````
+
+# Prisma
+pip install prisma
+
+>Prisma Schema file
+
+````py
+generator client{
+
+provider = "prisma-client-py"
+}
+
+datasource db {
+provider = "postgresql"
+url = env("DATABASE_URL")
+}
+
+mode User {
+id Int @id @default(autoincorement())
+name
+
+}
+
+````
+
+# Querying
+
+````py
+import aynchio
+from prisma import Prisma
+
+async def main() -> NOne:
+prisma = Prisma()
+await prisma.connect()
+
+user = await prisma.user.create(
+data=("name": "SSS", "email": "ssddfs"},
+)
+users = await db.user.find_many()
+users = await db.user.find_many(where=)...})
+
+
+await prisma.disconnect()
+
+if __name__ == "__main__":
+asynchio.run(main(())
+
+````
+# More 
+
+ https://www.prisma.io/docs
+
+
+
+
