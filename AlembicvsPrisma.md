@@ -43,6 +43,10 @@ name
 
 ````
 
+# COmplex Queries
+
+[VIEW] [MATERIALIZED VIEW]hich would serve as a table that does the hard SQL work from where an ORM can query the data easily. Then select or filter on it
+
 # Querying
 
 ````py
@@ -70,6 +74,9 @@ asynchio.run(main(())
 
  https://www.prisma.io/docs
 
+For Horses:
 
+https://www.cockroachlabs.com/docs/stable/frequently-asked-questions.html
 
+Greeaphical DB?
 
